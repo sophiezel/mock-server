@@ -1,6 +1,10 @@
 {
   "name": "aloy-mock",
   "version": "1.0.4",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/sophiezel/mock-server.git"
+  },
   "scripts": {
     "start": "nodemon"
   },
